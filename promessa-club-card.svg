@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title description">
+  <title id="title">Tessera digitale Promessa Club</title>
+  <desc id="description">Anteprima grafica sostituibile della tessera clienti Promessa Club.</desc>
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#203d52"/>
+      <stop offset=".52" stop-color="#122534"/>
+      <stop offset="1" stop-color="#0b151e"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9cdefe" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#358cca" stop-opacity=".2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="1" cy="0" r="1">
+      <stop offset="0" stop-color="#489bd2" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#489bd2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="558" rx="38" fill="url(#card)" stroke="#bce4fa" stroke-opacity=".34" stroke-width="2"/>
+  <rect x="2" y="2" width="896" height="556" rx="37" fill="url(#glow)"/>
+  <circle cx="777" cy="470" r="238" fill="none" stroke="#8acdf1" stroke-opacity=".1" stroke-width="2"/>
+  <circle cx="777" cy="470" r="184" fill="none" stroke="#8acdf1" stroke-opacity=".09" stroke-width="2"/>
+  <path d="M56 77h48l12 11-12 11H56z" fill="#70c3f1"/>
+  <text x="136" y="94" fill="#b9c9d4" font-family="Lato, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="5">AUTOCARROZZERIA</text>
+  <text x="55" y="266" fill="#f5f8fa" font-family="Lato, Arial, sans-serif" font-size="82" font-weight="900" letter-spacing="4">PROMESSA</text>
+  <text x="61" y="323" fill="#7fc9f4" font-family="Lato, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="11">CLUB</text>
+  <path d="M60 366h376" stroke="url(#shine)" stroke-width="3"/>
+  <text x="60" y="423" fill="#d0dce4" font-family="Lato, Arial, sans-serif" font-size="24">La tua tessera digitale</text>
+  <text x="60" y="486" fill="#92a8b7" font-family="Lato, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4">MONTALTO DI CASTRO</text>
+  <g transform="translate(665 185)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 99h13l17-10 23-35c4-7 11-11 20-11h55c10 0 17 4 22 13l19 33 16 8 7 11v17h-17a20 20 0 0 0-40 0H63a20 20 0 0 0-40 0H8v-19l-3-7Z" stroke="#75c5f2" stroke-width="6"/>
+    <path d="m51 83 16-25c2-3 5-5 10-5h19v30H51Zm57-30h22c6 0 10 3 14 8l14 22h-50V53Z" stroke="#f1f6f9" stroke-width="4"/>
+    <circle cx="43" cy="128" r="13" fill="#152c3b" stroke="#f1f6f9" stroke-width="5"/>
+    <circle cx="160" cy="128" r="13" fill="#152c3b" stroke="#f1f6f9" stroke-width="5"/>
+  </g>
+  <path d="M60 519h780" stroke="#fff" stroke-opacity=".12"/>
+</svg>

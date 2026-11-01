@@ -1,55 +1,30 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Cookie Policy</title>
-	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
-	<link rel="stylesheet" href="styles.css">
-	<style>
-		body {
-			color: #000; /* Set font color to black */
-		}
-	</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Informazioni su cookie e tecnologie utilizzate da Autocarrozzeria Promessa.">
+  <meta name="theme-color" content="#09090a">
+  <title>Cookie | Autocarrozzeria Promessa</title>
+  <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="legal.css">
 </head>
 <body>
-	<div class="container my-5">
-		<h1 class="text-center mb-4">Cookie Policy</h1>
-		<p>Questa pagina descrive come utilizziamo i cookie in conformità al GDPR e alle Linee Guida del Garante 2021.</p>
-		
-		<h3>Uso dei cookie</h3>
-		<p>Il sito utilizza esclusivamente cookie tecnici necessari al funzionamento. Non utilizza:</p>
-		<ul>
-			<li>Cookie di profilazione</li>
-			<li>Cookie di marketing</li>
-			<li>Cookie di terze parti</li>
-			<li>Pixel pubblicitari</li>
-			<li>Google Analytics (salvo diversa futura implementazione)</li>
-		</ul>
-		
-		<h3>Tipologie di cookie utilizzati</h3>
-		<h4>1. Cookie tecnici</h4>
-		<p>Necessari per:</p>
-		<ul>
-			<li>Visualizzazione corretta delle pagine</li>
-			<li>Sicurezza</li>
-			<li>Gestione sessione tecnica</li>
-		</ul>
-		<p>Non richiedono consenso.</p>
-		
-		<h4>2. Assenza di cookie di profilazione</h4>
-		<p>Il sito non effettua attività di tracciamento commerciale.</p>
-		
-		<h3>Gestione cookie</h3>
-		<p>L’utente può modificare le preferenze cookie tramite:</p>
-		<ul>
-			<li>Impostazioni del browser</li>
-		</ul>
-		<p>La disabilitazione dei cookie tecnici potrebbe compromettere la navigazione.</p>
-	</div>
-	<footer class="text-center py-4 bg-dark text-white">
-		<p>© 2021 Autocarrozzeria Promessa. Tutti i diritti riservati.</p>
-		<p><a href="privacy-policy.html" class="text-white">Privacy Policy</a> | <a href="terms-and-conditions.html" class="text-white">Termini e Condizioni</a></p>
-	</footer>
+  <header class="legal-header"><a href="index.html" class="legal-brand" aria-label="Autocarrozzeria Promessa"><img src="img/promessa-logo.png" alt="Autocarrozzeria Promessa"></a><a href="index.html">Torna al sito ↗</a></header>
+  <main class="legal-main">
+    <h1>Cookie e tecnologie</h1>
+    <p class="legal-lead">Come il sito usa cookie, archiviazione tecnica e contenuti forniti da servizi esterni.</p>
+
+    <h2>Cookie e strumenti non essenziali</h2>
+    <p>Il sito non integra strumenti di analisi del traffico o pubblicità comportamentale. La mappa Google non viene caricata finché non scegli “Visualizza la mappa”; dopo il caricamento Google può ricevere dati tecnici e applicare le proprie tecnologie. I link a Google Maps, WhatsApp e ai social aprono servizi esterni con informative e impostazioni proprie.</p>
+
+    <h2>Caratteri</h2>
+    <p>Le pagine richiedono il carattere Lato da Google Fonts, che riceve la normale richiesta tecnica del browser.</p>
+
+    <h2>Gestione dal browser</h2>
+    <p>Puoi gestire o cancellare cookie e dati locali dalle impostazioni del browser. Se non vuoi trasmettere dati a Google tramite la mappa, non selezionare “Visualizza la mappa” e usa il link alle indicazioni.</p>
+  </main>
+  <footer class="legal-footer"><span>© <span id="year"></span> Autocarrozzeria Promessa</span><nav><a href="privacy-policy.html">Privacy</a><a href="terms-and-conditions.html">Termini</a></nav></footer>
+  <script>document.querySelector("#year").textContent = String(new Date().getFullYear());</script>
 </body>
 </html>

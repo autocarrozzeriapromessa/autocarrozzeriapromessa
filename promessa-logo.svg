@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 148" role="img" aria-labelledby="title description">
+  <title id="title">Autocarrozzeria Promessa</title>
+  <desc id="description">Sagoma di un’auto e marchio Autocarrozzeria Promessa.</desc>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#81d3fb"/>
+      <stop offset="1" stop-color="#2684c4"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f8fbfd"/>
+      <stop offset="1" stop-color="#c5d3dd"/>
+    </linearGradient>
+  </defs>
+  <path d="M20 111V34q0-12 12-12h133q12 0 12 12v77q0 12-12 12H32q-12 0-12-12Z" fill="#121c25" stroke="#347eaa" stroke-width="2"/>
+  <path d="M36 93h10l13-8 17-28q4-6 12-6h36q9 0 14 8l17 25 10 5 5 9v9h-14a14 14 0 0 0-28 0H77a14 14 0 0 0-28 0H38v-9l-2-5Z" fill="none" stroke="url(#blue)" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <path d="m66 80 13-22q2-4 8-4h13v27H66Zm42-26h14q6 0 9 5l14 22h-37V54Z" fill="none" stroke="url(#metal)" stroke-linejoin="round" stroke-width="2.7"/>
+  <path d="M39 92h29m42-11h42m-90 17h9m68 0h9" fill="none" stroke="#f4f8fa" stroke-linecap="round" stroke-width="2.7"/>
+  <circle cx="63" cy="106" r="9" fill="#121c25" stroke="#f4f8fa" stroke-width="3"/>
+  <circle cx="133" cy="106" r="9" fill="#121c25" stroke="#f4f8fa" stroke-width="3"/>
+  <circle cx="63" cy="106" r="3" fill="url(#blue)"/>
+  <circle cx="133" cy="106" r="3" fill="url(#blue)"/>
+  <path d="M205 28h2v92h-2z" fill="url(#blue)"/>
+  <text x="231" y="52" fill="#aebbc5" font-family="Lato, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="5">AUTOCARROZZERIA</text>
+  <text x="227" y="103" fill="url(#metal)" font-family="Lato, Arial, sans-serif" font-size="51" font-weight="900" letter-spacing="4">PROMESSA</text>
+  <path d="M231 120h415" stroke="url(#blue)" stroke-linecap="round" stroke-width="3"/>
+  <circle cx="655" cy="120" r="3" fill="#81d3fb"/>
+</svg>
