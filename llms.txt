@@ -1,0 +1,50 @@
+# Autocarrozzeria Promessa
+
+> Autocarrozzeria a Montalto di Castro (VT), Italia. Si occupa di carrozzeria, verniciatura, riparazioni, tagliandi, diagnostica e manutenzione meccanica per ogni tipo di veicolo.
+
+Dati dell'attività:
+
+- Denominazione: Autocarrozzeria Promessa di Daniel Herta
+- Esperienza: 32 anni nel settore della carrozzeria
+- Partita IVA: 02431110564
+- Indirizzo: Zona Industriale, Strada Castrense SNC, 01014 Montalto di Castro (VT), Italia
+- Telefono e WhatsApp: +39 353 380 6561
+- Email: autocarrozzeriapromessa@gmail.com
+- Lingua del sito: italiano
+
+Informazioni importanti:
+
+- Il sito è solo informativo: i servizi descritti sono indicativi e possono cambiare.
+- Le informazioni pubblicate non sono un preventivo vincolante. Per preventivi e disponibilità bisogna contattare direttamente l'officina.
+- Il sito non riporta prezzi né orari di apertura: vanno chiesti per telefono, WhatsApp o email.
+
+## Servizi
+
+- [Carrozzeria e lamieristica](https://autocarrozzeriapromessa.netlify.app/#services): riparazione della carrozzeria e lavori di lamiera
+- [Verniciatura](https://autocarrozzeriapromessa.netlify.app/#services): verniciatura e finitura della carrozzeria
+- [Riparazioni](https://autocarrozzeriapromessa.netlify.app/#services): riparazioni per ogni tipo di veicolo
+- [Manutenzione meccanica](https://autocarrozzeriapromessa.netlify.app/#services): manutenzione per mantenere l'auto efficiente
+- [Tagliandi](https://autocarrozzeriapromessa.netlify.app/#services): tagliandi completi di manutenzione programmata
+- [Diagnostica](https://autocarrozzeriapromessa.netlify.app/#services): controlli per individuare la causa dei problemi del veicolo
+- [Gomme e cerchi](https://autocarrozzeriapromessa.netlify.app/#services): sostituzione gomme e verniciatura cerchi, su richiesta
+- [Tuning](https://autocarrozzeriapromessa.netlify.app/#services): modifiche personalizzate, su richiesta
+
+## Pagine principali
+
+- [Home](https://autocarrozzeriapromessa.netlify.app/): presentazione dell'officina
+- [Lavori](https://autocarrozzeriapromessa.netlify.app/#mechanics): foto di lavori e dell'officina, con forno di verniciatura e area di preparazione
+- [Contatti](https://autocarrozzeriapromessa.netlify.app/#contact): telefono, WhatsApp, email e indirizzo
+
+## Contatti e social
+
+- [WhatsApp](https://wa.me/393533806561): chat diretta con l'officina
+- [Google Maps](https://maps.app.goo.gl/9HrKXsAQpuHZJemcA): posizione e indicazioni stradali
+- [Instagram](https://www.instagram.com/autocarrozzeria_promessa): profilo ufficiale
+- [Facebook](https://www.facebook.com/people/Autocarrozzeria-Promessa/100093437081986/): pagina ufficiale
+- [TikTok](https://www.tiktok.com/@autocarrozzeria_promessa): profilo ufficiale
+
+## Optional
+
+- [Privacy Policy](https://autocarrozzeriapromessa.netlify.app/privacy-policy): trattamento dei dati personali
+- [Cookie Policy](https://autocarrozzeriapromessa.netlify.app/cookie-policy): cookie e tecnologie usate dal sito
+- [Termini e Condizioni](https://autocarrozzeriapromessa.netlify.app/terms-and-conditions): condizioni d'uso del sito
